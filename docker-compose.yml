@@ -1,0 +1,11 @@
+services:
+  n8n:
+    container_name: n8n
+    image: n8nio/n8n:1.114.4
+
+    networks:
+      - local-network
+
+networks:
+  local-network:
+    driver: bridge
