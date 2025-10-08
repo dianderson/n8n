@@ -11,6 +11,7 @@ services:
       - N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true
     volumes:
       - ./workflows:/home/node/.n8n
+    user: "1000:1000"
     networks:
       - n8n-network
 
